@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NAN Restaurant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://kit.fontawesome.com/1c305fb364.js" crossorigin="anonymous"></script>
+    <!-- For icons -->
+  </head>
+  <body class="font-sans text-gray-900">
+    <!-- HEADER / NAVBAR -->
+    <header class="bg-gray-900 text-white">
+      <div class="container mx-auto flex justify-between items-center p-4">
+        <h1 class="text-2xl font-bold">NAN Restaurant</h1>
+        <nav>
+          <ul class="flex gap-6">
+            <li><a href="#home" class="hover:text-yellow-400">Home</a></li>
+            <li><a href="#menu" class="hover:text-yellow-400">Menu</a></li>
+            <li><a href="#about" class="hover:text-yellow-400">About Us</a></li>
+            <li>
+              <a href="#contact" class="hover:text-yellow-400">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section
+      id="home"
+      class="relative h-[80vh] flex items-center justify-center bg-cover bg-center"
+      style="
+        background-image: url('/image/background.jpg');
+      "
+    >
+      <div class="bg-black bg-opacity-50 p-8 rounded text-center">
+        <h2 class="text-4xl md:text-6xl font-bold text-white mb-6">
+          Delicious Food, Made Fresh
+        </h2>
+        <a
+          href="#menu"
+          class="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded-lg text-lg"
+          >View Menu</a
+        >
+      </div>
+    </section>
+
+    <!-- MENU SECTION -->
+    <section id="menu" class="container mx-auto py-16">
+      <h3 class="text-3xl font-bold text-center mb-10">Our Menu</h3>
+      <div class="grid gap-8 grid-cols-1 md:grid-cols-3">
+        <!-- Item 1 -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg">
+          <img
+            src="/image/pizza.jpg"
+            alt="Pizza"
+            class="rounded-t-lg"
+          />
+          <div class="p-4">
+            <h4 class="text-xl font-semibold">Pizza</h4>
+            <p class="text-gray-600">Cheesy and hot from the oven.</p>
+            <p class="font-bold mt-2">$12.00</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg">
+          <img
+            src="/image/pasta.jpg"
+            alt="Pasta"
+            class="rounded-t-lg"
+          />
+          <div class="p-4">
+            <h4 class="text-xl font-semibold">Pasta</h4>
+            <p class="text-gray-600">Freshly made with rich sauces.</p>
+            <p class="font-bold mt-2">$10.00</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="bg-white rounded-lg shadow hover:shadow-lg">
+          <img
+            src="/image/salad.jpg"
+            alt="Salad"
+            class="rounded-t-lg"
+          />
+          <div class="p-4">
+            <h4 class="text-xl font-semibold">Salad</h4>
+            <p class="text-gray-600">Crisp and healthy goodness.</p>
+            <p class="font-bold mt-2">$8.00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="bg-gray-100 py-16">
+      <div class="container mx-auto grid md:grid-cols-2 gap-10 items-center">
+        <img
+          src="image/AboutUs.jpg"
+          alt="Restaurant"
+          class="rounded-lg shadow"
+        />
+        <div>
+          <h3 class="text-3xl font-bold mb-4">About Us</h3>
+          <p class="text-gray-700 leading-relaxed">
+            At NAN Restaurant, we believe in serving meals that bring joy.
+            Our chefs use the freshest ingredients to craft delicious dishes
+            that keep our guests coming back. Whether it's a casual dinner or a
+            special occasion, we're here to make every meal memorable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="container mx-auto py-16">
+      <h3 class="text-3xl font-bold text-center mb-10">Contact Us</h3>
+      <form class="max-w-lg mx-auto bg-white shadow rounded-lg p-8 space-y-4">
+        <input
+          type="text"
+          placeholder="Your Name"
+          class="w-full p-3 border rounded"
+        />
+        <input
+          type="email"
+          placeholder="Your Email"
+          class="w-full p-3 border rounded"
+        />
+        <textarea
+          placeholder="Your Message"
+          rows="5"
+          class="w-full p-3 border rounded"
+        ></textarea>
+        <button
+          type="submit"
+          class="w-full bg-yellow-500 hover:bg-yellow-600 text-white p-3 rounded"
+        >
+          Send Message
+        </button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-400 text-white text-center py-6">
+      <p>
+        © 2025 NAN Restaurant | Follow us: 
+        <ul class="container mx-auto flex gap-6 justify-between items-center p-4">
+          <li>Facebook <i class="fa-brands fa-facebook"></i></li>
+          <li>Twitter <i class="fa-brands fa-twitter"></i></li>
+          <li>Instagram <i class="fab fa-instagram"></i></li>
+        </ul>
+      </p>
+    </footer>
+  </body>
+</html>
